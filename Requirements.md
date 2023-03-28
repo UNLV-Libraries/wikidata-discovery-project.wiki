@@ -1,7 +1,34 @@
-Requirement types are: functional, technical, and business. See the corresponding tables for each. All requirements are coded for traceability.
+Requirement types are: functional, technical, and business. See the corresponding tables for each. All requirements are coded for traceability. Functional and technical requirements should be written in a form that is logically testable.
 
 ## Functional Requirements
-| Req Code | Requirement text | Implemented (Y/N) |
+| Req Code | Requirement text | Implemented (Y/I/N) |
 | -------- | ----- | ----- |
 | FR001 | The system should allow administrators to configure the application to filter query scope without changes to source code. For example, create a filter setting to change the organizational scope of all queries from University of Nevada, Las Vegas to Cornell University. | Y |
+| FR002 | The system should serialize the results of any given query initiated by the user as JSON or CSV; the system should save such results to a location accessible by the user. | N |
+| FR003 | The system should apply images for entities whenever possible when creating graphs of application data. | N |
+| FR004 | The system should provide a search service against textual descriptions at the item level in Wikidata, including the text of label and description entities. | N |
+| FR005 | Users should be able to access the details of a given entity provided in the in-scope list of entities for people, collections, and topics. | N |
+| FR006 | The system should provide in-scope access points for people, collections, and topics. | I | 
+| FR007 | The user should be provided with a list of properties for creating graph representations of data. Candidates are: occupation, field of work, place of burial, parent (mother, father), place of birth. | N |
+| FR008 | The "main subject" property (P921) should only be used to retrieve collection data within the application | N |
+| FR009 | The user should be presented with a map representation of data when location information is present. | N |
+
+
+
+
+## Technical Requirements
+| Req Code | Requirement text | Implemented (Y/N/I) |
+| -------- | ----- | ----- |
+| TR001 | The system should support (x) number of simultaneous connections. **NOTE:** requirement requires additional definition. | N |
+| TR002 | The filtering configurations required by the application should be accessible and writable via the application database. | I |
+
+## Business Requirements
+| Req Code | Requirement text | Implemented (Y/I/N) |
+| -------- | ----- | ----- |
+| BR001 | The application project should be organized and managed as an open-source project. | I |
+| BR002 | An organization should be able to configure the application to work within its scope. | I |
+| BR003 | Page styling for the application should follow styling standards for UNLV applications to the degree possible. | N |
+
+
+
 
