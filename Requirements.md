@@ -3,5 +3,5 @@ Requirement types are: functional, technical, and business. See the correspondin
 ## Functional Requirements
 | Req Code | Requirement text | Implemented (Y/N) |
 | -------- | ----- | ----- |
-| FR001 | This is a bogus requirement meant to understand the workings of the table | N |
+| FR001 | The system should allow administrators to configure the application to filter query scope without changes to source code. For example, create a filter setting to change the organizational scope of all queries from University of Nevada, Las Vegas to Cornell University. | Y |
 
