@@ -3,6 +3,8 @@
 
 **Steps:**
 1. User types URL and presses the ENTER key.
-2. System provides the application with home page in focus.
+2. System provides the application with home page in focus. 
 * 2a: The site is down, and the system provides an explanatory alternative web page.
+3. The user chooses one of the following tools from the menu: People; Collections; Topics.
+* 3a. The system fails to load the tool, logs the error in the application database, and provides the user an explanatory alternative web page.
 
