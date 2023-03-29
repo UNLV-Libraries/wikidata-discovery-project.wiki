@@ -6,13 +6,13 @@ Requirement types are: functional, technical, and business. See the correspondin
 | FR001 | The system should allow administrators to configure the application to filter query scope without changes to source code. For example, create a filter setting to change the organizational scope of all queries from University of Nevada, Las Vegas to Cornell University. | Y |
 | FR002 | The system should serialize the results of any given query initiated by the user as JSON or CSV; the system should save such results to a location accessible by the user. | N |
 | FR003 | The system should apply images for entities whenever possible when creating graphs of application data. | N |
-| FR004 | The system should provide a search service against textual descriptions of entities loaded in the list views of people, collections, and topics, including the text of label and description entities. | N |
+| FR004 | The system should provide a search service against textual descriptions of entities loaded in the list views of people, collections, and topics, including the text of label and description entities. | I |
 | FR005 | Users should be able to access the details of a given entity provided in the in-scope list of entities for people, collections, and topics. | N |
 | FR006 | The system should provide in-scope access points for people, collections, and topics. | I | 
 | FR007 | The user should be provided with a list of properties for creating graph representations of data. Candidates are: occupation, field of work, place of burial, parent (mother, father), place of birth. | N |
 | FR008 | The "main subject" property (P921), presented in "item details" or "topics" should be used to retrieve only collection data. | N |
 | FR009 | The user should be presented with a map representation of data when location information is present. | N |
-
+| FR010 | item lists exceeding 20 rows should be paginated and accessed sequentially using a "page links" pattern. | N |
 
 
 
