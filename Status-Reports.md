@@ -14,7 +14,7 @@
 
 I inserted a custom tag in the SPARQL that works like a filter (see below). When the query is called, the app inserts the qcode into the query so that the scope can be changed to a different institution w/o rewriting the app. 
 
-![filter record image](https://drive.google.com/file/d/12IvGEuX482tcZ-aIaGqeOMQN0MYxJ_o0/view?usp=share_link)
+[![filter record image](screen shot of Django admin form)](https://drive.google.com/file/d/12IvGEuX482tcZ-aIaGqeOMQN0MYxJ_o0/view?usp=share_link)
 
 Here's the query, now stored in the database and accessible via the admin app. We can drop as many saved queries as we like into this table and access/run them from inside the web app. 
 ![SPARQL record image](https://drive.google.com/file/d/1lCSEOeFOOjSccWtIx2b7uWGzrGbqLfbv/view?usp=share_link)
