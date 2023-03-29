@@ -4,10 +4,23 @@ Features are any distinct aspect of the source code and related objects built fo
 **Description**: Allows SPARQL queries stored in the application database to include filters that are dynamically inserted into the stored SPARQL code at runtime, prior to submitting the query to the wikidata service.
 
 **components**: 
- * a table called "discover_filters" that stores the unique name of the filter and the tag used to insert the Wikidata entity code at runtime. 
- * a table called "discover_wdquery" that stores the SPARQL statements. 
+ * a table called "discover_filters" that stores the unique name of the filter and the tag used to insert the Wikidata entity code at runtime. Accessed using the admin application.
+ * a table called "discover_wdquery" that stores the SPARQL statements. Accessed using the admin application.
  * functions in sparql.py.
  * a series of functions in web_models.py that retrieve SPARQL datasets and present them as objects to Django templates. All functions begin with "get_" .
 
 **Supporting Requirements**: [FR001](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
 [BR002](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#business-requirements)
+
+## People Discovery Tool
+
+## Collections & Oral Histories Discovery Tool
+
+## Topics Discovery Tool
+
+## Graph Visualizer
+
+## Query History List
+
+## Data Download Tool
+
