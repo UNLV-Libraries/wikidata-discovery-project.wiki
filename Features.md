@@ -6,7 +6,8 @@ Features are any distinct aspect of the source code and related objects built fo
 **components**: 
  * a table called "discover_filters" that stores the unique name of the filter and the tag used to insert the Wikidata entity code at runtime. 
  * a table called "discover_wdquery" that stores the SPARQL statements. 
- * a series of functions in the web_models.py file that perform the parsing, submitting, and returning of data. All functions begin with "get_" .
+ * functions in sparql.py.
+ * a series of functions in web_models.py that perform the parsing, submitting, and returning of data. All functions begin with "get_" .
 
 **Supporting Requirements**: [FR001](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
 [BR002](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#business-requirements)
