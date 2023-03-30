@@ -13,14 +13,14 @@ Requirement types are: functional, technical, and business. See the correspondin
 | FR008 | The "main subject" property (P921), presented in "item details" or "topics" should be used to retrieve only collection data. | N |
 | FR009 | The user should be presented with a map representation of data when location information is present. | N |
 | FR010 | item lists exceeding 20 rows should be paginated and accessed sequentially using a "page links" pattern. | N |
-
-
+| FR011 | The administrator should be able to configure the "agent" property of the SPARQLWrapper service object using the Django admin application. The property consists of an application identifier, e.g., "PyDiscoverApp/1.0," an application author reference URL, e.g., "https://www.wikidata.org/wiki/User:Aehulet" and a contact email, e.g., "andre.hulet@unlv.edu." | N |
+| FR012 | The query filtering configurations required by the application should be accessible and writable via the Django admin application. | I |
 
 ## Technical Requirements
-| Req Code | Requirement text | Implemented (Y/N/I) |
+| Req Code | Requirement text | Implemented (Y/I/N) |
 | -------- | ----- | ----- |
 | TR001 | The system should support (x) number of simultaneous connections. **NOTE:** requirement requires additional definition. | N |
-| TR002 | The filtering configurations required by the application should be accessible and writable via the application database. | I |
+
 
 ## Business Requirements
 | Req Code | Requirement text | Implemented (Y/I/N) |
