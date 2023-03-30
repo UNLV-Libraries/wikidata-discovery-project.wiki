@@ -1,4 +1,3 @@
-# Features
 Features are any distinct aspect of the source code and related objects built for the application and can be thought of as functional units. 
 ## Runtime SPARQL Filter
 **Description**: Allows SPARQL queries stored in the application database to include filters that are dynamically inserted into the stored SPARQL code at runtime, prior to submitting the query to the wikidata service.
