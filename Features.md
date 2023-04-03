@@ -30,31 +30,36 @@ Features are any distinct aspect of the source code and related objects built fo
 
 **Components:**
 
-**Supporting Requirements:**
+**Supporting Requirements:** [FR004, FR005, FR006, FR007, FR009](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
+
 ## Subjects Discovery Tool
 **Description:** The tools returns a master list of main subjects (P921) applied to items in the UNLV scope. This list can be searched, and its elements selected, to create filters of collections and oral histories.
 
 **Components:**
 
-**Supporting Requirements:** [FR004](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) [FR006](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) [FR007](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
+**Supporting Requirements:** [FR004, FR006, FR007](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
+
 ## Graph Visualizer
-**Description:**
+**Description:** The graph visualizer should show graphed links between related entities. The links should correspond to one or more Wikidata properties, which the user selects in the interface before loading the graph view. For each discovery tool, there should be a default property used to show links automatically after search results in a given tool are returned. 
 
 **Components:**
 
-**Supporting Requirements:**
+**Supporting Requirements:** [FR003a, b, & c](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) [TR002](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#technical-requirements)
+
 ## Map Visualizer
 **Description:**
 
 **Components:**
 
 **Supporting Requirements:**
+
 ## Query History List
 **Description:**
 
 **Components:**
 
 **Supporting Requirements:**
+
 ## Data Download Tool
 **Description:**
 
