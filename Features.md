@@ -16,14 +16,14 @@ Features are any distinct aspect of the source code and related objects built fo
 
 **Components:**
 
-**Supporting Requirements:**
+**Supporting Requirements:** [FR004, FR006, FR006, FR009](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) 
 
 ## Corporate Bodies Discovery Tool
 **Description:**
 
 **Components:**
 
-**Supporting Requirements:**
+**Supporting Requirements:** [FR004, FR006, FR006, FR009](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) 
 
 ## Collections & Oral Histories Discovery Tools
 **Description:**
