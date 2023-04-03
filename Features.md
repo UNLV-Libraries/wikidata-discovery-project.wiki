@@ -31,12 +31,12 @@ Features are any distinct aspect of the source code and related objects built fo
 **Components:**
 
 **Supporting Requirements:**
-## Topics Discovery Tool
-**Description:**
+## Subjects Discovery Tool
+**Description:** The tools returns a master list of main subjects (P921) applied to items in the UNLV scope. This list can be searched, and its elements selected, to create filters of collections and oral histories.
 
 **Components:**
 
-**Supporting Requirements:**
+**Supporting Requirements:** [FR004](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) [FR006](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) [FR007](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
 ## Graph Visualizer
 **Description:**
 
