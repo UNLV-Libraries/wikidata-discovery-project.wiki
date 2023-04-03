@@ -5,16 +5,17 @@ Requirement types are: functional, technical, and business. See the correspondin
 | -------- | ----- | ----- |
 | FR001 | The system should allow administrators to configure the application to filter query scope without changes to source code. For example, create a filter setting to change the organizational scope of all queries from University of Nevada, Las Vegas to Cornell University. | Y |
 | FR002 | The system should serialize the results of any given query initiated by the user as JSON or CSV; the system should save such results to a location accessible by the user. | N |
-| FR003 | The system should apply images for entities whenever possible when creating graphs of application data. | N |
+| FR003a | The system should provide a graphed view of search results whenever possible. | I |
+| FR003b | The system should apply images for entities whenever possible when creating graphs of application data. | N |
+| FR003c | The user should be provided with a list of properties for creating graph representations of data. Candidates are: occupation, field of work, place of burial, parent (mother, father), place of birth. | N |
 | FR004 | The system should provide a search service against textual descriptions of entities loaded in the list views of people, collections, and topics, including the text of label and description entities. | I |
 | FR005 | Users should be able to access the details of a given entity provided in the in-scope list of entities for people, collections, and topics. | N |
-| FR006 | The system should provide in-scope access points for people, collections, and topics. | I | 
-| FR007 | The user should be provided with a list of properties for creating graph representations of data. Candidates are: occupation, field of work, place of burial, parent (mother, father), place of birth. | N |
-| FR008 | The "main subject" property (P921), presented in "item details" or "topics" should be used to retrieve only collection data. | N |
-| FR009 | The user should be presented with a map representation of data when location information is present. | N |
-| FR010 | item lists exceeding 20 rows should be paginated and accessed sequentially using a "page links" pattern. | N |
-| FR011 | The administrator should be able to configure the "agent" property of the SPARQLWrapper service object using the Django admin application. The property consists of an application identifier, e.g., "PyDiscoverApp/1.0," an application maintainer reference URL, e.g., "https://www.wikidata.org/wiki/User:Aehulet" and a contact email, e.g., "andre.hulet@unlv.edu." | N |
-| FR012 | The query filtering configurations required by the application should be accessible and writable via the Django admin application. | I |
+| FR006 | The system should provide in-scope access points for people, corporate bodies, collections, oral histories, and subjects. | I | 
+| FR007 | The "main subject" property (P921), presented in "item details" or "topics" should be used to retrieve only collection data. | N |
+| FR008 | The user should be presented with a map representation of data when location information is present. | N |
+| FR009 | item lists exceeding 20 rows should be paginated and accessed sequentially using a "page links" pattern. | N |
+| FR010 | The administrator should be able to configure the "agent" property of the SPARQLWrapper service object using the Django admin application. The property consists of an application identifier, e.g., "PyDiscoverApp/1.0," an application maintainer reference URL, e.g., "https://www.wikidata.org/wiki/User:Aehulet" and a contact email, e.g., "andre.hulet@unlv.edu." | N |
+| FR011 | The query filtering configurations required by the application should be accessible and writable via the Django admin application. | I |
 
 ## Technical Requirements
 | Req Code | Requirement text | Implemented (Y/I/N) |
