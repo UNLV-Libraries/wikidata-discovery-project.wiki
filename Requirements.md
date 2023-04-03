@@ -8,7 +8,7 @@ Requirement types are: functional, technical, and business. See the correspondin
 | FR003a | The system should provide a graphed view of search results whenever possible. | I |
 | FR003b | The system should apply images for entities whenever possible when creating graphs of application data. | N |
 | FR003c | The user should be provided with a list of properties for creating graph representations of data. Candidates are: occupation, field of work, place of burial, parent (mother, father), place of birth. | N |
-| FR004 | The system should provide a search service against textual descriptions of entities loaded in the list views of people, collections, and topics, including the text of label and description entities. | I |
+| FR004 | The system should provide a search service against textual descriptions of entities loaded in the list views of people, corporate bodies, collections, oral histories, and topics, including the text of label and description entities. | I |
 | FR005 | Users should be able to access the details of a given entity provided in the in-scope list of entities for people, corporate bodies, collections, and oral histories. | N |
 | FR006 | The system should provide in-scope access points for people, corporate bodies, collections, oral histories, and subjects. | I | 
 | FR007 | The "main subject" property (P921), presented in "item details" or "topics" should be used to retrieve only collection and oral history data. | N |
