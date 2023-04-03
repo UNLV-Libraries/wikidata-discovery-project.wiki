@@ -1,3 +1,19 @@
+# April 3, 2023
+**Headline:** Graph Visualization to be locally integrated with the app.
+ * This may require multiple days of work.
+
+**Sprint 2 Plan:**
+ * [Graph Visualizer](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#graph-visualizer): import external Vis.Js library into local project; record library version. Integrate graph view with filtering process so that graph updates dynamically after a keyword search. Integrate graph relationship pick list so users can set one or more properties for the graph.
+ * [Corporate Bodies](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#corporate-bodies-discovery-tool): Create application objects and user interface presentation.
+ * [Oral Histories](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#collections--oral-histories-discovery-tools): Create application objects and user interface presentation.
+ * [Subjects](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#subjects-discovery-tool): -- Formerly 'Topics' -- Update query used to retrieve master list; create filter functionality in which select subject(s) return collections and/or oral histories having the subject(s). 
+
+**Work this week:**
+ * Vis.js integration and optimization.
+ * basic presentation for Corporate Bodies and Oral Histories.
+
+
+
 # March 24, 2023
 1. Install the PostGRES database and administrative tools: this is the database the app will use when it's publicly available. It's open source and thus free, and I have some familiarity with it. 
 
