@@ -12,14 +12,52 @@ Features are any distinct aspect of the source code and related objects built fo
 [BR002](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#business-requirements)
 
 ## People Discovery Tool
+**Description:**
 
-## Collections & Oral Histories Discovery Tool
+**Components:**
 
+**Supporting Requirements:**
+
+## Corporate Bodies Discovery Tool
+**Description:**
+
+**Components:**
+
+**Supporting Requirements:**
+
+## Collections & Oral Histories Discovery Tools
+**Description:**
+
+**Components:**
+
+**Supporting Requirements:**
 ## Topics Discovery Tool
+**Description:**
 
+**Components:**
+
+**Supporting Requirements:**
 ## Graph Visualizer
+**Description:**
 
+**Components:**
+
+**Supporting Requirements:**
+## Map Visualizer
+**Description:**
+
+**Components:**
+
+**Supporting Requirements:**
 ## Query History List
+**Description:**
 
+**Components:**
+
+**Supporting Requirements:**
 ## Data Download Tool
+**Description:**
 
+**Components:**
+
+**Supporting Requirements:**
