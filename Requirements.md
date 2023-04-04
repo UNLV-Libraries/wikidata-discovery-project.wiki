@@ -21,7 +21,9 @@ Requirement types are: functional, technical, and business. See the correspondin
 | Req Code | Requirement text | Implemented (Y/I/N) |
 | -------- | ----- | ----- |
 | TR001 | The system should support (x) number of simultaneous connections. **NOTE:** requirement requires additional definition. | N |
-| TR002 | All javascript libraries should be included as local files whenever possible to ensure acceptable performance, e.g., quick and complete loading of graph imagery in line with specifications for that library. 
+| TR002 | All javascript libraries should be included as local files whenever possible to ensure acceptable performance, e.g., quick and complete loading of graph imagery in line with specifications for that library. | N |
+| TR003 | All unhandled application exceptions should be logged on the server according to organization, error type, procedure in which error occurred, date/time. | I |
+
 
 ## Business Requirements
 | Req Code | Requirement text | Implemented (Y/I/N) |
