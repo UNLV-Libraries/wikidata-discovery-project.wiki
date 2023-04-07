@@ -1,3 +1,24 @@
+# April 7, 2023
+**Headlines"**: Graph visualizer updates dynamically according to search; user can filter collection results by one or more selected subjects. 
+
+**Worked Completed:** 
+* Visualization library locally installed and integrated with project files.
+* Graph updates dynamically based on search results for people. - see image.
+* basic toolip feature when hovering over graph node. - see image.
+* hook built for initiating search result/graph update based on graph node selection - see image.
+![image](https://user-images.githubusercontent.com/123813950/230687191-0421b043-f500-4676-a0bf-88d12e27f45a.png)
+* Application caches subjects in database.
+* User can search subjects, select one or more results, and filter collections. -- see image.
+![image](https://user-images.githubusercontent.com/123813950/230688530-8ca6eed4-501c-4487-a404-5932037e643e.png)
+* **Meeting with sys admins on 4/6:** Andre planning for start of user testing in early May; John & Johnny to create Ubuntu 22.04 virtual server with MySQL 8.1, Django 4.04, Python 3.10, Apache (ver?); Jonathan to send VPN set up instructions to Andre; Andre to validate switch from PostGRES to MySQL backend.
+ 
+**Work for next week**:
+* [Graph Visualizer](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#graph-visualizer): styling for tooltip on node hover; finish dynamic querying through selected graph nodes.
+* testing MySQL database technology for application backend, per sys admin request.
+* Andre to set up VPN connection.
+* [Corporate Bodies](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#corporate-bodies-discovery-tool): Create application objects and user interface presentation.
+ * [Oral Histories](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#collections--oral-histories-discovery-tools): Create application objects and user interface presentation.
+
 # April 3, 2023
 **Headline:** Graph Visualization to be locally integrated with the app.
  * This may require multiple days of work.
