@@ -10,11 +10,13 @@ Requirement types are: functional, technical, and business. See the correspondin
 | FR003c | The user should be provided with a list of properties for creating graph representations of data. Candidates are: occupation, field of work, place of burial, parent (mother, father), place of birth. | N |
 | FR003d | when the user selects a property node on the graph, the system should be able to return a new result set filtered by the property. | I |
 | FR003e | when the user selects an entity node on the graph, the system should provide all available details on that entity (see FR005). | N |
+| FR003f | the user should be able to enlarge the graph view. | N | 
 | FR004 | The system should provide a search service against textual descriptions of entities loaded in the list views of people, corporate bodies, collections, oral histories, and topics, including the text of label and description entities. | I |
 | FR005 | Users should be able to access the details of a given entity provided in the in-scope list of entities for people, corporate bodies, collections, and oral histories. | N |
 | FR006 | The system should provide distinct page views for people, corporate bodies, collections, oral histories, and subjects. | I | 
 | FR007 | The "main subject" property (P921), presented in "item details" or "subjects" should be used to retrieve only collection and corporate body data. | N |
-| FR008 | The user should be presented with a map representation of data when geographic location information is present. | N |
+| FR008a | The user should be presented with a map representation of data when geographic location information is present. | N |
+| FR008b | The should should be able to enlarge the map view. | N |
 | FR009 | item lists exceeding 20 rows should be paginated and accessed sequentially using a "page links" pattern. | N |
 | FR010 | The administrator should be able to configure the "agent" property of the SPARQLWrapper service object using the Django admin application. The property consists of an application identifier, e.g., "PyDiscoverApp/1.0," an application maintainer reference URL, e.g., "https://www.wikidata.org/wiki/User:Aehulet" and a contact email, e.g., "andre.hulet@unlv.edu." | N |
 | FR011 | The query filtering configurations required by the application should be accessible and writable via the Django admin application. | I |
