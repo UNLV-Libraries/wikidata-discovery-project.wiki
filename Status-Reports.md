@@ -1,3 +1,21 @@
+# April 17, 2023
+**Headlines**: Graph shows entity-specific node properties in hovering tooltip for Persons and Collections; New Knowledge Panel use case.
+
+**Work Completed:**
+* Switched application database from PostGRES to MySQL 8.
+   * Refactored some data access code and wrote functions to replace one Django querying feature not supported for MySQL (I've requested the Captains of Django to address the issue!)
+* Data integration and presentation for the Oral Histories tab.
+* Removed data loading when user initially clicks a tab. All data comes courtesy of searching. Accepted by Darnelle and Cory at sprint demo.
+* User now able to dynamically search by graph node selection.
+
+**Sprint 3 Plan:**
+* Review of application vm set up by John.
+* refactor some code in the Views layer and improve code commenting.
+* Add Corporate Bodies feature
+* pick relation-type feature
+* hyperlink selected property values on pages.
+* Start Knowledge Panel feature (hopefully).
+
 # April 7, 2023
 **Headlines"**: Graph visualizer updates dynamically according to search; user can filter collection results by one or more selected subjects. 
 
