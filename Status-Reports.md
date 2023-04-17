@@ -1,5 +1,5 @@
 # April 17, 2023
-**Headlines**: Graph shows entity-specific node properties in hovering tooltip for Persons and Collections; New Knowledge Panel use case.
+**Headlines**: Graph shows entity-specific node properties in hovering tooltip for Persons and Collections; New [Knowledge Panel](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#knowledge-panel) use case; Updated Home Page use case.
 
 **Work Completed:**
 * Switched application database from PostGRES to MySQL 8.
