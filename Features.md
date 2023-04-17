@@ -46,6 +46,13 @@ Features are any distinct aspect of the source code and related objects built fo
 
 **Supporting Requirements:** [FR003a, b, & c](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) [TR002](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#technical-requirements)
 
+## Knowledge Panel
+**Description:** this will be a separate tab that can also be called from other tabs, e.g., Subjects. the top half of the panel will show all resources related to a given subject(s) **inside** UNLV's scope selected by the user. The bottom half will allow the user to query Wikidata **outside** of UNLV's scope to look for works (and possibly other resources) related to the selected subject(s). 
+
+**Components:**
+
+**Supporting Requirements:**
+
 ## Map Visualizer
 **Description:**
 
