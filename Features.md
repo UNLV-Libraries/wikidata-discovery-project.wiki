@@ -11,6 +11,13 @@ Features are any distinct aspect of the source code and related objects built fo
 **Supporting Requirements**: [FR001](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
 [BR002](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#business-requirements)
 
+## Home Page
+**Description:** This page provides a brief introduction to the Discovery tool in the top half of the page. In the bottom half, one or more charts will display statistics about UNLV holdings cataloged in Wikidata, such as the percentage distribution of resources based on entity type: human, collection, corporate body, etc.  
+
+**Components:**
+
+**Supporting Requirements:**
+
 ## People Discovery Tool
 **Description:**
 
