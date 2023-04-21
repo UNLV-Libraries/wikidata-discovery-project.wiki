@@ -98,7 +98,14 @@ Features are any distinct aspect of the source code and related objects built fo
 * All "cache_" functions in db.py.
 * All related classes found in models.py
 
-**Supporting Requirements**:
+**Supporting Requirements**: TR001
+
+## Exception Handler/Logger
+**Description:**
+
+**Components:**
+
+**Supporting Requirements:** TR003
 
 ## Graph Visualizer
 **Description:** The graph visualizer shows graphed links between related entities. The links should correspond to one or more Wikidata properties, which the user selects in the interface before loading the graph view. For each discovery tool, there is a default property used to show links automatically after search results in a given tool are returned. However, the user can select one more other relationship properties to use in the graph. The properties provided depend on the given tool.
