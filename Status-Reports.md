@@ -1,3 +1,23 @@
+# April 21, 2023
+**Headlines**: ore.library.unlv.edu set up by John and Johnny and reviewed by Andre.
+
+**Work Completed:**
+* application vm set up and reviewed. User accounts and permissions set up for Ubuntu, MySQL, Apache, and the /data/www/ directory, which will house the application installation. Initial installation planned for week of May 1.
+* Presentation of randomly selected images for People and Corporate Bodies landing pages (see screenshot below).
+* Refactored views layer to optimize form processing.
+* Fully integrated Corporate Bodies search & graph.
+* started graphing relation multi-select feature (FR003c).
+* removed tooltip entries with missing values (FR003g).
+
+![image](https://user-images.githubusercontent.com/123813950/233701556-38dbf6b9-47c8-42de-b057-31f38f607713.png)
+
+**Next Week**
+* Complete multi-select of graph relationship-type.
+* Hyperlink selected property values on pages.
+* Show all graph nodes as ellipses.
+* Switch node type evaluation from shape to color.
+* Sprint 3 demo (Friday).
+
 # April 17, 2023
 **Headlines**: Graph shows entity-specific node properties in hovering tooltip for Persons and Collections; New [Knowledge Panel](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#knowledge-panel) feature; Updated [Home Page](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#home-page) feature.
 
