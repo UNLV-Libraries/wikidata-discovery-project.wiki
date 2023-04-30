@@ -1,3 +1,22 @@
+# May 1, 2023
+**Headlines**: Graph functionality updated to support multiple relationship types; Code refactored, defect resolution in progress.
+
+![image](https://user-images.githubusercontent.com/123813950/235380686-2715bf16-03ce-4c2c-8c84-e7ad684f1068.png)
+
+**Work Completed**: 
+* Multi-select of graph relationship-type.
+* All graph nodes show as ellipses.
+* Switched node type evaluation from shape to color.
+* Additional code refactoring 
+* Sprint 3 demo.
+
+**Work Plan 5/1 - 5/12**
+* Complete post-refactor debug. Adding multiple relationship types by domain multiplied workflows in the code. Will take a little more tiime to stabilize.
+* Do initial deployment to ore.library.unlv.edu. Should be ready to deploy by mid-week.
+* Add selected hyperlinking of properties.
+* start work on knowledge graph.
+* Capture requirements for data downloads.
+
 # April 21, 2023
 **Headlines**: ore.library.unlv.edu set up by John and Johnny and reviewed by Andre.
 
