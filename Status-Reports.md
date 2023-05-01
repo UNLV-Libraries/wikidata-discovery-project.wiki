@@ -11,7 +11,7 @@
 * Sprint 3 demo.
 
 **Work Plan 5/1 - 5/12**
-* Complete post-refactor debug. Adding multiple relationship types by domain multiplied workflows in the code. Will take a little more tiime to stabilize.
+* Complete post-refactor debug. Adding multiple relationship types by domain created more paths through the code. Will take a little more time to stabilize.
 * Do initial deployment to ore.library.unlv.edu. Should be ready to deploy by mid-week.
 * Add selected hyperlinking of properties.
 * start work on knowledge graph.
