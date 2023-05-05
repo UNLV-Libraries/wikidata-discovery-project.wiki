@@ -1,3 +1,16 @@
+# May 5, 2023
+**Headline**: Application not yet deployed to ore.library.unlv.edu.
+  * Had to overcome MySQL security issues following Drupal installation (should have done more research!). Spent two days recreating a clean MySQL Server installation after unintentionally installing MariaDB as part of the Drupal installation. 
+
+**Worked Completed**:
+* Resolution of numerous issues around MySQL installation and authentication.
+* rebuild and installation of mysqlclient module needed for the application.
+* completed defect resolution for querying list and graph for all domains (people, corps, collections, oral histories).
+
+**Next Week**: 
+* Deploy application dev.8 to ore.library.unlv.edu
+* work on Knowledge Panel and Home Page features.
+
 # May 1, 2023
 **Headlines**: Graph functionality updated to support multiple relationship types; Code refactored, defect resolution in progress.
 
