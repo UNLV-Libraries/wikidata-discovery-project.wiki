@@ -9,6 +9,7 @@
 **Work Completed Last Week:**
  * Johnny renamed app server to "wikiframe.library.unlv.edu"; working on obtaining valid SSL cert.
  * Darnelle reviewed application version dev.10.2 and provided change requests to Andre. See the [project page](https://github.com/UNLV-Libraries/wikidata-discovery-project/projects) for details.
+ * Andre added all current SPARQL source code to the git repository.
  * Andre made changes from Darnelle's list: branding & messaging; status animation while graph is loading.
  * Andre began work on consolidating four-page results functionality into a one-page results class.
 
