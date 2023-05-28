@@ -1,3 +1,23 @@
+# May 29, 2023
+**Headlines**: Application renamed to "wikiframe VG (Visual Graph)"; Query history feature complete.
+
+![image](https://github.com/UNLV-Libraries/wikidata-discovery-project/assets/123813950/9a575196-5ff3-4473-8bd5-ad052c3a3601)
+
+***
+ 
+
+**Work Completed Last Week:**
+ * Johnny renamed app server to "wikiframe.library.unlv.edu"; working on obtaining valid SSL cert.
+ * Darnelle reviewed application version dev.10.2 and provided change requests to Andre. See the [project page](https://github.com/UNLV-Libraries/wikidata-discovery-project/projects) for details.
+ * Andre made changes from Darnelle's list: branding & messaging; status animation while graph is loading.
+ * Andre began work on consolidating four-page results functionality into a one-page results class.
+
+**Sprint Plan**
+ * Continue one-page results redesign.
+ * Continue making Darnelle's requested changes.
+ * Deploy dev.11 to wikiframe.
+
+
 # May 5, 2023
 **Headline**: Application not yet deployed to ore.library.unlv.edu.
   * Had to overcome MySQL security issues following Drupal installation (should have done more research!). Spent two days recreating a clean MySQL Server installation after unintentionally installing MariaDB as part of the Drupal installation. 
