@@ -18,7 +18,7 @@
 * Sprint demo on Friday.
 
 # May 29, 2023
-**Headlines**: Application renamed to "wikiframe VG (Visual Graph)"; Query history feature complete.
+## **Headlines**: Application renamed to "wikiframe VG (Visual Graph)"; Query history feature complete.
 
 ![image](https://github.com/UNLV-Libraries/wikidata-discovery-project/assets/123813950/9a575196-5ff3-4473-8bd5-ad052c3a3601)
 
@@ -39,7 +39,7 @@
 
 
 # May 5, 2023
-**Headline**: Application not yet deployed to ore.library.unlv.edu.
+## **Headline**: Application not yet deployed to ore.library.unlv.edu.
   * Had to overcome MySQL security issues following Drupal installation (should have done more research!). Spent two days recreating a clean MySQL Server installation after unintentionally installing MariaDB as part of the Drupal installation. 
 
 **Worked Completed**:
@@ -52,7 +52,7 @@
 * work on Knowledge Panel and Home Page features.
 
 # May 1, 2023
-**Headlines**: Graph functionality updated to support multiple relationship types; Code refactored, defect resolution in progress.
+## **Headlines**: Graph functionality updated to support multiple relationship types; Code refactored, defect resolution in progress.
 
 ![image](https://user-images.githubusercontent.com/123813950/235380686-2715bf16-03ce-4c2c-8c84-e7ad684f1068.png)
 
@@ -71,7 +71,7 @@
 * Capture requirements for data downloads.
 
 # April 21, 2023
-**Headlines**: ore.library.unlv.edu set up by John and Johnny and reviewed by Andre.
+# **Headlines**: ore.library.unlv.edu set up by John and Johnny and reviewed by Andre.
 
 **Work Completed:**
 * application vm set up and reviewed. User accounts and permissions set up for Ubuntu, MySQL, Apache, and the /data/www/ directory, which will house the application installation. Initial installation planned for week of May 1.
@@ -91,7 +91,7 @@
 * Sprint 3 demo (Friday).
 
 # April 17, 2023
-**Headlines**: Graph shows entity-specific node properties in hovering tooltip for Persons and Collections; New [Knowledge Panel](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#knowledge-panel) feature; Updated [Home Page](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#home-page) feature.
+## **Headlines**: Graph shows entity-specific node properties in hovering tooltip for Persons and Collections; New [Knowledge Panel](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#knowledge-panel) feature; Updated [Home Page](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#home-page) feature.
 
 **Work Completed:**
 * Switched application database from PostGRES to MySQL 8.
@@ -109,7 +109,7 @@
 * Start Knowledge Panel feature (hopefully).
 
 # April 7, 2023
-**Headlines"**: Graph visualizer updates dynamically according to search; user can filter collection results by one or more selected subjects. 
+## **Headlines"**: Graph visualizer updates dynamically according to search; user can filter collection results by one or more selected subjects. 
 
 **Worked Completed:** 
 * Visualization library locally installed and integrated with project files.
@@ -130,7 +130,7 @@
  * [Oral Histories](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Features#collections--oral-histories-discovery-tools): Create application objects and user interface presentation.
 
 # April 3, 2023
-**Headline:** Graph Visualization to be locally integrated with the app.
+## **Headline:** Graph Visualization to be locally integrated with the app.
  * This may require multiple days of work.
 
 **Sprint 2 Plan:**
