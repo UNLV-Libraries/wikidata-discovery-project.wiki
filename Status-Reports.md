@@ -1,3 +1,21 @@
+# June 2, 2023
+## **Headline**: New Wikiframe Version, dev.12, Deployed to Ore.
+
+![image](https://github.com/UNLV-Libraries/wikidata-discovery-project/assets/123813950/93e0fc78-dace-4e40-aa7f-d1890eaf9309)
+
+**Dev.12 Features**
+* updated page headings to reflect name change, etc.
+* query history selection box; keeps prior three queries, by facet.
+* "back to results" button on item details page.
+* status message and spinning gif while graph loads (a bit hokey, I'm working on a styled progress bar to replace it).
+* facet tabs stay highlighted after user selects.
+* *NOTE*: The new deployed version is acting buggy. Probably a glitch in the current deployment process. Will address on Monday.
+
+**Next Week**:
+* More work on UX functionality.
+* More class-based view refactoring.
+* Sprint demo on Friday.
+
 # May 29, 2023
 **Headlines**: Application renamed to "wikiframe VG (Visual Graph)"; Query history feature complete.
 
