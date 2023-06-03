@@ -7,6 +7,7 @@
 * updated page headings to reflect name change, etc.
 * query history selection box; keeps prior three queries, by facet.
 * "back to results" button on item details page.
+* hyperlinks for ark URIs and other properties containing "http..." values. 
 * status message and spinning gif while graph loads (a bit hokey, I'm working on a styled progress bar to replace it).
 * facet tabs stay highlighted after user selects.
 * *NOTE*: The new deployed version is acting buggy. Probably a glitch in the current deployment process. Will address on Monday.
