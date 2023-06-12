@@ -1,3 +1,17 @@
+# June 9, 2023
+## **Headline**: Search Queue Feature Stabilized; Preparing for User Testing
+
+**Work this week**
+* queue debugging
+* other search engine debugging
+* standardization and refinement of terms used in source code (code maintenance issue)
+
+**Work for next week**
+* Andre to write test scripts; Darnelle & Cory to review
+* Deploy dev.13 to wikiframe server, with help from John & Johnny
+* multi-user testing start-up (hopefully)
+* on-going defect resolution from testing
+
 # June 2, 2023
 ## **Headline**: New Wikiframe Version, dev.12, Deployed to Ore.
 
