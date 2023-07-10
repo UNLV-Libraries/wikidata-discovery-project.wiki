@@ -29,6 +29,7 @@ Requirement types are: functional, technical, and business. See the correspondin
 | FR014 | The system should provide links back to the three most recent queries run by the user. | Y |
 | FR015a | The system should provide a knowledge panel, organized by Subject(s) (other classes TBD), that shows all available resources at UNLV related to the Subject(s), based on available wikidata. | N |
 | FR015b | The user should be able to search from the Knowledge Panel for selected Wikidata items outside of the UNLV SCAA scope but related by one or more domains, e.g. works by Subject or Person. | N | 
+| FR016 | The application should provide a faceted search capability, in which all available values for a given in-scope property (facet) are shown and can be multi-selected as search criteria. | N |
 
 ## Technical Requirements
 | Req Code | Requirement text | Implemented (Y/I/N) |
