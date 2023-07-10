@@ -80,25 +80,28 @@ Features are any distinct aspect of the source code and related objects built fo
 
 **Supporting Requirements:** [FR004, FR006, FR007](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
 
-## Search Feature
-**Description:** The Search feature is accessed on every data domain tool page. It performs keyword/keyphrase search on all item labels and descriptions to provides users with an intuitive way to access linked Wikidata entities and their details. Search is initiated by typing, but can subsequently be performed by interacting with graphed search results. The user can select either entity nodes or relationship nodes to re-filter results. Alternately the user can filter by one or more Subjects on the Subjects page by selecting subjects returned from keyword search. The selections are used to loaded the Collections_filtered page with all results available for the selected subjects.
+## Search Engine
+**Description:** The Search engine retrieves wikidata entities in scope and maps the semantic relationships between them using property shared property values. These results are rendered in list and graph form for every search against a Wikiframe application class. Currently, users initiate searches by typing keywords or key phrases that Wikidata uses to scan item labels and item descriptions for matches. Subsequent Once a result set is returned, users can interact with the graph to perform new searches for a given entity or semantic relationship. Alternately the user can filter by one or more Subjects on the "Search by Subjects" page by selecting one or more subjects returned from keyword search. The selections are used to load the Collections_filtered page with all results available for the selected subjects. Processing done with the search engine also keeps the Search History Queue up to date.
+
+A future Wikiframe release will allow users to choose to show subject results on the Corporate Bodies and Oral Histories page as well as Collections.
 
 **Components:**
-* the SearchForm, NodeSelectForm, RestrictSubjectForm classes in forms.py
-* All "_filtered" functions in views.py
+* web_methods.reduce_search_results
+* the forms.SearchForm, forms.NodeSelectForm, and forms.RestrictSubjectForm.
+* the process_search function in views.py
 * The "process_" form functions in views.py
-* All related classes found in models.py that interact with wikidata cached in the database backend.
+* All application classes found in models.py, which interact with wikidata cached in the database backend.
 
 **Supporting Requirements:** FR003..., FR004, FR014, FR015
 
-## Wikidata Caching Service
-**Description**:This internal application service caches wikidata in the application database about People, Corporate Bodies, Collections, Oral Histories, and Subjects. Only slowly changing data is cached, and the cache is updated nightly. This improves application performance and reduces the load on the Wikidata SPARQL endpoint. However, some queries are sent in real-time to the endpoint based on user workflows.
+## Wikidata Caching Utility
+**Description**:This internal application service caches wikidata in the application database about People, Corporate Bodies, Collections, Oral Histories, and Subjects. The cache is updated nightly. This improves application performance and reduces the load on the Wikidata SPARQL endpoint. The utility may also be run from the "utilities page, accessible by administrators. Note that some queries are sent in real-time to the Wikidata query service based on user workflows.
 
 **Components**: 
 * All "cache_" functions in db.py.
 * All related classes found in models.py
 
-**Supporting Requirements**: TR001
+**Supporting Requirements**: FR004, FR006, TR001, TR004
 
 ## Exception Handler/Logger
 **Description:**
@@ -107,10 +110,14 @@ Features are any distinct aspect of the source code and related objects built fo
 
 **Supporting Requirements:** TR003
 
-## Graph Visualizer
-**Description:** The graph visualizer shows graphed links between related entities. The links should correspond to one or more Wikidata properties, which the user selects in the interface before loading the graph view. For each discovery tool, there is a default property used to show links automatically after search results in a given tool are returned. However, the user can select one more other relationship properties to use in the graph. The properties provided depend on the given tool.
+## Graph Engine
+**Description:** The graph engine shows graphed links between related entities returned from a search. The links should correspond to one or more Wikidata properties, which the user selects in the interface before loading the graph view. For each discovery tool, there is a default property used to show links automatically after search results in a given tool are returned. However, the user can select one more other relationship properties to use in the graph. The properties provided depend on the given tool.
 
 **Components:**
+ - graph.py
+ - The Vis.js external library
+ - graph_functions.js
+ - on-page JavaScript for rendering graph node property tooltips.
 
 **Supporting Requirements:** [FR003...](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) [TR002](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#technical-requirements)
 
@@ -128,12 +135,12 @@ Features are any distinct aspect of the source code and related objects built fo
 
 **Supporting Requirements:**
 
-## Query History List
-**Description:**
+## Search History Queue
+**Description:** The history queue keeps track of the three most recent searches the user has performed. Users access their history in the select box control underneath the keyword search bar. Once a historical search is reloaded, it becomes the most recent search and shows in the top of the search queue.
 
-**Components:**
+**Components:** Django session object; forms.py, queue_mgr.py, views.py.init_session
 
-**Supporting Requirements:**
+**Supporting Requirements:** FR014.
 
 ## Data Download Tool
 **Description:**
