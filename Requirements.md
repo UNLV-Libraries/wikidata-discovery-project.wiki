@@ -20,7 +20,7 @@ Requirement types are: functional, technical, and business. See the correspondin
 | FR007 | The "main subject" property (P921), presented in "item details" or "subjects" should be used to retrieve only collection, oral history, and corporate body data. | Y |
 | FR008a | The user should be presented with a map representation of data when geographic location information is present. | N |
 | FR008b | The user should should be able to enlarge the map view (duplicate of RF003f). | Y |
-| FR009 | (removed) item lists exceeding 20 rows should be paginated and accessed sequentially using a "page links" pattern. | N |
+| FR009 | (paused) item lists exceeding 20 rows should be paginated and accessed sequentially using a "page links" pattern. | N |
 | FR010 | The administrator should be able to configure the "agent" property of the SPARQLWrapper service object using the Django admin application. The property consists of an application identifier, e.g., "PyDiscoverApp/1.0," an application maintainer reference URL, e.g., "https://www.wikidata.org/wiki/User:Aehulet" and a contact email, e.g., "andre.hulet@unlv.edu." | Y |
 | FR011 | The query filtering configurations required by the application should be accessible and writable via the Django admin application. | Y |
 | FR012a | In the item details view, properties pointing to known data (e.g., 'oral history at: UNLV', or an HTTP expression) should be hyperlinked and allow the system to retrieve that data into a standard view, e.g. Oral Histories or an external page. **NOTE** http values work like this, but query by property does not (yet). | I |
