@@ -36,6 +36,8 @@ Requirement types are: functional, technical, and business. See the correspondin
 | TR001 | The system should support (x) number of simultaneous connections. **NOTE:** requirement requires additional definition. | N |
 | TR002 | All javascript libraries should be included as local files whenever possible to ensure acceptable performance, e.g., quick and complete loading of graph imagery in line with specifications for that library. | Y |
 | TR003 | All unhandled application exceptions should be logged on the server according to organization, error type, procedure in which error occurred, date/time. | Y |
+| TR004 | Users should expect sub-second response times in most cases when loading the results list. | Y |
+| TR005 | For searches that return fewer than 200 results, users should expect the graph to load in less than ten seconds | Y | 
 
 
 
