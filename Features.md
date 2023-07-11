@@ -6,7 +6,7 @@ Features are any distinct aspect of the source code and related objects built fo
  * back-end table "discover_filter". Stores the unique name of the filter tag used to insert the Wikidata property value at runtime. Accessed using the Django admin application.
  * back-end table "discover_wdquery". Stores the SPARQL statements. Accessed using the admin application.
  * sparql.py.
- * web_models'get_' These functions retrieve SPARQL datasets and present them as python objects to Django templates. 
+ * web_models.'get_'. These functions retrieve SPARQL datasets and present them as python objects to Django templates. 
 
 **Supporting Requirements**: [FR001](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
 [BR002](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#business-requirements)
