@@ -3,10 +3,10 @@ Features are any distinct aspect of the source code and related objects built fo
 **Description**: Allows SPARQL queries stored in the application database to include filter tags ( \~*[filt-tag-name]*\~ ) that are dynamically replaced in the stored SPARQL code with a corresponding property value, prior to submitting the query to the Wikidata query service. Filters and their values are stored in a separate configuration table in the application back-end, and can be modified without changing source code.
 
 **components**: 
- * a table called "discover_filter" that stores the unique name of the filter tag used to insert the Wikidata property value at runtime. Accessed using the Django admin application.
- * a table called "discover_wdquery" that stores the SPARQL statements. Accessed using the admin application.
+ * back-end table "discover_filter". Stores the unique name of the filter tag used to insert the Wikidata property value at runtime. Accessed using the Django admin application.
+ * back-end table "discover_wdquery". Stores the SPARQL statements. Accessed using the admin application.
  * sparql.py.
- * a series of functions in web_models.py that retrieve SPARQL datasets and present them as python objects to Django templates. All functions begin with "get_" .
+ * web_models'get_' These functions retrieve SPARQL datasets and present them as python objects to Django templates. 
 
 **Supporting Requirements**: [FR001](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
 [BR002](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#business-requirements)
@@ -64,8 +64,8 @@ A future Wikiframe release will allow users to choose to show subject results on
 **Description**:This internal application service caches wikidata in the application database about People, Corporate Bodies, Collections, Oral Histories, and Subjects. The cache is updated nightly. This improves application performance and reduces the load on the Wikidata SPARQL endpoint. The utility may also be run from the "utilities page, accessible by administrators. Note that some queries are sent in real-time to the Wikidata query service based on user workflows.
 
 **Components**: 
-* All "cache_" functions in db.py.
-* All related classes found in models.py
+* db.'cache_' functions.
+* models.py - all application classes.
 
 **Supporting Requirements**: FR004, FR006, TR001, TR004
 
