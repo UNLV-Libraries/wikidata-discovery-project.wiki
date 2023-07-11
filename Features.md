@@ -1,12 +1,12 @@
 Features are any distinct aspect of the source code and related objects built for the application and can be thought of as functional units. 
 ## Runtime SPARQL Filter
-**Description**: Allows SPARQL queries stored in the application database to include filters that are dynamically inserted into the stored SPARQL code at runtime, prior to submitting the query to the wikidata service.
+**Description**: Allows SPARQL queries stored in the application database to include filter tags ( ~*[filt-tag-name]*~ ) that are dynamically replaced in the stored SPARQL code with a corresponding property value, prior to submitting the query to the Wikidata query service. Filters and their values are stored in a separate configuration table in the application back-end, and can be modified without changing source code.
 
 **components**: 
- * a table called "discover_filter" that stores the unique name of the filter and the tag used to insert the Wikidata entity code at runtime. Accessed using the admin application.
+ * a table called "discover_filter" that stores the unique name of the filter tag used to insert the Wikidata property value at runtime. Accessed using the Django admin application.
  * a table called "discover_wdquery" that stores the SPARQL statements. Accessed using the admin application.
- * functions in sparql.py.
- * a series of functions in web_models.py that retrieve SPARQL datasets and present them as objects to Django templates. All functions begin with "get_" .
+ * sparql.py.
+ * a series of functions in web_models.py that retrieve SPARQL datasets and present them as python objects to Django templates. All functions begin with "get_" .
 
 **Supporting Requirements**: [FR001](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
 [BR002](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#business-requirements)
@@ -15,63 +15,26 @@ Features are any distinct aspect of the source code and related objects built fo
 **Description:** This page provides an introduction to the Discovery tool in main body of the page. In the right-side panel, one or more charts will display statistics about UNLV holdings cataloged in Wikidata, such as the percentage distribution of resources based on entity type: human, collection, corporate body, etc.  
 
 **Components:** 
-* Existing Models for each domain
-* New saved queries filterable by Subject, Person for the SPARQL Filter feature. 
-* Search Feature components
-* Others TBD
+* SPARQL queries for each chart, saved in the discover_wdquery table.
+* sparql.py
+* web_methods.py  
+* The external JavaScript library, Chart.js.
 
-**Supporting Requirements:** FR013
+**Supporting Requirements:** FR001, FR011, FR013
 
-## People Discovery Tool
-**Description:** This tool is accessed via the People menu item. It performs comprehensive keyword/keyphrase search on "human" Wikidata items within the UNLV SCAA scope. It has dynamic map updating based on search results and the ability to interact with graph nodes to see additional data and to launch new queries by node selection. 
+## Discovery Tool: Collections, Oral Histories, People, Corporate Bodies
+**Description:** This feature is presented to the user as four distinct tabs, one for each application class. Each landing page provides the keyword search bar and the search history queue select box, and there are context-appropriate instructions and suggestions for searching. Selected images relevant to each application class show under the controls. After the user performs a initial search, the graph of the results appears in enlarged view. The user must close the enlarged view to see both the result list alongside the fully interactive graph with its interactive search tools. Users access properties for a result in three ways: by hovering over its node in the graph; by clicking the 'full item details' hyperlink in the graph tooltip; by clicking the 'details' hyperlink for a result in the list.
 
-**Components:**
-* process_search in views.py
-* Search Feature components
-* The item function in views.py and the base_item template.
-* JavaScript methods found in graph_functions.js the "static" folder 
-* base_people and base_people_filtered in the templates
-* Six-image generator-- get_images_humans in web_methods.py
+**Components:** 
+* base_people.html, base_collections.html, base_orals.html, base_corps.html
+* base_people_filtered.html, base_collections_filtered.html, base_orals_filtered.html, base_corps_filtered.html
+* views.people, views.collections, views.oralhistories, views.corpbodies, views.item.
+* views.process_search
+* static/graph_functions.js
+* static/filtered_head.js
+* web_methods.'get_images_' functions
 
-**Supporting Requirements:** [FR003..., FR004, FR006, FR006, FR009](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) 
-
-## Corporate Bodies Discovery Tool
-**Description:** This tool is accessed via the Corporate Bodies menu item. It performs comprehensive keyword/keyphrase search on relevant corporate-body Wikidata items within the UNLV SCAA scope. It has dynamic map updating based on search results and the ability to interact with graph nodes to see additional data and to launch new queries by node selection. 
-
-**Components:**
-* corpbodies & corpbodies_filtered functions in views.py
-* Search Feature components
-* The item function in views.py and the base_item template.
-* Graph integration JavaScript methods found in Static and within templates 
-* base_corpbodies and base_corpbodies_filtered in Templates
-* Six-image generator-- get_images_others in web_methods.py
-
-**Supporting Requirements:** [FR003..., FR004, FR006, FR006, FR009](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements) 
-
-## Collections Discovery Tool
-**Description:** This tool is accessed via the Collections menu item. It performs comprehensive keyword/keyphrase search on collections and manuscripts Wikidata items within the UNLV SCAA scope. It has dynamic map updating based on search results and the ability to interact with graph nodes to see additional data and to launch new queries by node selection. 
-
-**Components:**
-* collections & collections_filtered functions in views.py
-* Search Feature components
-* The item function in views.py and the base_item template.
-* Graph integration JavaScript methods found in Static and within templates 
-* base_collections and base_collections_filtered in Templates
-
-**Supporting Requirements:** [FR003..., FR004, FR005, FR006, FR007, FR009](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
-
-## Oral Histories Discovery Tool
-**Description:** This tool is accessed via the Oral Histories menu item. It performs comprehensive keyword/keyphrase search on oral histories associated with Wikidata "human" items within the UNLV SCAA scope. It has dynamic map updating based on search results and the ability to interact with graph nodes to see additional data and to launch new queries by node selection. 
-
-**Components:**
-* oralhistories & oralhistories_filtered functions in views.py
-* Search Feature components
-* The item function in views.py.
-* base_oralhistories and base_oralhistories_filtered templates.
-* Graph integration JavaScript methods found in Static and within templates 
-
-
-**Supporting Requirements:** FR003..., FR004, FR005, FR006
+**Requirements:** FR003..., FR005, FR006, FR012... 
 
 ## Subjects Discovery Tool
 **Description:** The tools returns a master list of main subjects (P921) applied to items in the UNLV scope. This list can be searched, and its elements selected, to create filters of collections and oral histories.
