@@ -29,10 +29,10 @@ A future Wikiframe release will allow users to choose to show subject results on
 
 **Components:**
 * web_methods.reduce_search_results
-* the forms.SearchForm, forms.NodeSelectForm, and forms.RestrictSubjectForm.
-* the process_search function in views.py
-* The "process_" form functions in views.py
-* All application classes found in models.py, which interact with wikidata cached in the database backend.
+* forms.SearchForm, forms.NodeSelectForm, and forms.RestrictSubjectForm.
+* views.process_search 
+* views.'process_' functions.
+* All application classes found in models.py, which interact with wikidata cached in the database back-end.
 
 **Supporting Requirements:** FR003..., FR004, FR014, FR015
 
@@ -56,6 +56,10 @@ A future Wikiframe release will allow users to choose to show subject results on
 **NOTE:** This feature currently works for collections only (version: dev.16). Support for displaying oral histories and corporate bodies will be included in a future release. 
 
 **Components:**
+* forms.RestrictSubjectForm
+* forms.SearchForm
+* views.subjects
+* views.subjects_filtered
 
 **Supporting Requirements:** [FR004, FR006, FR007](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
 
