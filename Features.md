@@ -1,6 +1,6 @@
 Features are any distinct aspect of the source code and related objects built for the application and can be thought of as functional units. 
 ## Runtime SPARQL Filter
-**Description**: Allows SPARQL queries stored in the application database to include filter tags ( ~*[filt-tag-name]*~ ) that are dynamically replaced in the stored SPARQL code with a corresponding property value, prior to submitting the query to the Wikidata query service. Filters and their values are stored in a separate configuration table in the application back-end, and can be modified without changing source code.
+**Description**: Allows SPARQL queries stored in the application database to include filter tags ( \~*[filt-tag-name]*\~ ) that are dynamically replaced in the stored SPARQL code with a corresponding property value, prior to submitting the query to the Wikidata query service. Filters and their values are stored in a separate configuration table in the application back-end, and can be modified without changing source code.
 
 **components**: 
  * a table called "discover_filter" that stores the unique name of the filter tag used to insert the Wikidata property value at runtime. Accessed using the Django admin application.
@@ -21,6 +21,20 @@ Features are any distinct aspect of the source code and related objects built fo
 * The external JavaScript library, Chart.js.
 
 **Supporting Requirements:** FR001, FR011, FR013
+
+## Search Engine
+**Description:** The Search engine retrieves wikidata entities in scope and maps the semantic relationships between them using property shared property values. These results are rendered in list and graph form for every search against a Wikiframe application class. Currently, users initiate searches by typing keywords or key phrases that Wikidata uses to scan item labels and item descriptions for matches. Subsequently, once a result set is returned, users can interact with the graph to perform new searches for a given entity or semantic relationship. Alternately the user can filter by one or more Subjects on the "Search by Subjects" page by selecting one or more subjects returned from keyword search. The selections are used to load the Collections_filtered page with all results available for the selected subjects. Processing done with the search engine also keeps the Search History Queue up to date.
+
+A future Wikiframe release will allow users to choose to show subject results on the Corporate Bodies and Oral Histories page as well as Collections.
+
+**Components:**
+* web_methods.reduce_search_results
+* the forms.SearchForm, forms.NodeSelectForm, and forms.RestrictSubjectForm.
+* the process_search function in views.py
+* The "process_" form functions in views.py
+* All application classes found in models.py, which interact with wikidata cached in the database backend.
+
+**Supporting Requirements:** FR003..., FR004, FR014, FR015
 
 ## Discovery Tool: Collections, Oral Histories, People, Corporate Bodies
 **Description:** This feature is presented to the user as four distinct tabs, one for each application class. Each landing page provides the keyword search bar and the search history queue select box, and there are context-appropriate instructions and suggestions for searching. Selected images relevant to each application class show under the controls. After the user performs a initial search, the graph of the results appears in enlarged view. The user must close the enlarged view to see both the result list alongside the fully interactive graph with its interactive search tools. Users access properties for a result in three ways: by hovering over its node in the graph; by clicking the 'full item details' hyperlink in the graph tooltip; by clicking the 'details' hyperlink for a result in the list.
@@ -43,19 +57,6 @@ Features are any distinct aspect of the source code and related objects built fo
 
 **Supporting Requirements:** [FR004, FR006, FR007](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Requirements#functional-requirements)
 
-## Search Engine
-**Description:** The Search engine retrieves wikidata entities in scope and maps the semantic relationships between them using property shared property values. These results are rendered in list and graph form for every search against a Wikiframe application class. Currently, users initiate searches by typing keywords or key phrases that Wikidata uses to scan item labels and item descriptions for matches. Subsequent Once a result set is returned, users can interact with the graph to perform new searches for a given entity or semantic relationship. Alternately the user can filter by one or more Subjects on the "Search by Subjects" page by selecting one or more subjects returned from keyword search. The selections are used to load the Collections_filtered page with all results available for the selected subjects. Processing done with the search engine also keeps the Search History Queue up to date.
-
-A future Wikiframe release will allow users to choose to show subject results on the Corporate Bodies and Oral Histories page as well as Collections.
-
-**Components:**
-* web_methods.reduce_search_results
-* the forms.SearchForm, forms.NodeSelectForm, and forms.RestrictSubjectForm.
-* the process_search function in views.py
-* The "process_" form functions in views.py
-* All application classes found in models.py, which interact with wikidata cached in the database backend.
-
-**Supporting Requirements:** FR003..., FR004, FR014, FR015
 
 ## Wikidata Caching Utility
 **Description**:This internal application service caches wikidata in the application database about People, Corporate Bodies, Collections, Oral Histories, and Subjects. The cache is updated nightly. This improves application performance and reduces the load on the Wikidata SPARQL endpoint. The utility may also be run from the "utilities page, accessible by administrators. Note that some queries are sent in real-time to the Wikidata query service based on user workflows.
@@ -67,9 +68,11 @@ A future Wikiframe release will allow users to choose to show subject results on
 **Supporting Requirements**: FR004, FR006, TR001, TR004
 
 ## Exception Handler/Logger
-**Description:**
+**Description:** captures information on both handled and unhandled exceptions. Exception information is written to the issue.log file in the website application directory.
 
 **Components:**
+* ../wikidataDiscovery/issue.log
+* wd_utils.catch_err
 
 **Supporting Requirements:** TR003
 
@@ -87,27 +90,31 @@ A future Wikiframe release will allow users to choose to show subject results on
 ## Knowledge Panel
 **Description:** this will be a separate tab that can also be called from other tabs, e.g., Subjects. the top half of the panel will show all resources related to a given subject(s) **inside** UNLV's scope selected by the user. The bottom half will allow the user to query Wikidata **outside** of UNLV's scope to look for works (and possibly other resources) related to the selected subject(s). 
 
-**Components:**
+**Components:** TBD
 
-**Supporting Requirements:**
+**Supporting Requirements:** FR015...
 
 ## Map Visualizer
-**Description:**
+**Description:** For in-scope Wikidata entries that include coordinate or other spatial data (e.g., geonames URIs), this feature presents entries on a map. If date data is also included in the entry, the map will provide a time scale presentation.
 
-**Components:**
+**Components:** TBD. This feature is not yet created.
 
-**Supporting Requirements:**
+**Supporting Requirements:** FR008...
 
 ## Search History Queue
 **Description:** The history queue keeps track of the three most recent searches the user has performed. Users access their history in the select box control underneath the keyword search bar. Once a historical search is reloaded, it becomes the most recent search and shows in the top of the search queue.
 
-**Components:** Django session object; forms.py, queue_mgr.py, views.py.init_session
+**Components:** 
+* Django session object 
+* forms.py 
+* queue_mgr.py 
+* views.py.init_session
 
 **Supporting Requirements:** FR014.
 
 ## Data Download Tool
-**Description:**
+**Description:**  this feature allows users to download the results of a given query. Formats will include JSON and CSV.
 
-**Components:**
+**Components:** TBD. This feature is not yet created.
 
-**Supporting Requirements:**
+**Supporting Requirements:** FR002
