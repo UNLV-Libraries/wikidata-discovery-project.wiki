@@ -51,7 +51,9 @@ A future Wikiframe release will allow users to choose to show subject results on
 **Requirements:** FR003..., FR005, FR006, FR012... 
 
 ## Subjects Discovery Tool
-**Description:** The tools returns a master list of main subjects (P921) applied to items in the UNLV scope. This list can be searched, and its elements selected, to create filters of collections and oral histories.
+**Description:** The tools returns a master list of main subjects (P921) applied to items in the UNLV scope. This list can be searched, and its elements selected, to create filters of collections, oral histories, or corporate bodies.
+
+**NOTE:** This feature currently works for collections only (version: dev.16). Support for displaying oral histories and corporate bodies will be included in a future release. 
 
 **Components:**
 
