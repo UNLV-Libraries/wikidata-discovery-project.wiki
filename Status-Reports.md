@@ -1,3 +1,32 @@
+# Aug 4, 2023
+## **Headline**: Wikiframe environment configuration work with sys admins beginning next week
+
+Now that Wikiframe is available outside the firewall, Johnny, John, and I will pursue some tasks to ensure the system is well-supported going forward. Here's a list of known tasks:
+
+*System/Environments*
+ * Custom error pages for the web server. These will notify users what's likely going on, and what to do when they get a "404" or "500" error.
+ * Create multiple Wikiframe server environments: test, fallback, and production.
+ * Write "runbook" for deploying, configuring, and troubleshooting the app.
+ * Get the mysqlimport utility working on the server: for updates to Wikiframe config/SPARQL tables.
+ * Get Django administration app pages working in server environments - for ongoing maintenance of config data in Prod.
+ 
+*New Features*
+ * geographic map views
+ * utility for scheduling jobs: Wikidata caching and error.log cycling (in progress)
+ * automatic updates to browser caches when static files change.
+ * others TBD
+
+**Work done this week**
+ * faceted search completion & deployment (dev 17)
+ * analysis of error log noise from external bots
+ * work on custom error pages (Django-specific solution forthcoming)
+
+**Work for next week**
+ * create test/fallback servers (depending on J & J's availability)
+ * custom error page deployment
+ * troubleshoot/test scheduler
+ * geo maps research and dev
+
 # June 9, 2023
 ## **Headline**: Search Queue Feature Stabilized; Preparing for User Testing
 
