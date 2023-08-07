@@ -7,6 +7,7 @@ Now that Wikiframe is available outside the firewall, Johnny, John, and I will p
  * Custom error pages for the web server. These will notify users what's likely going on, and what to do when they get a "404" or "500" error.
  * Review existing server security and config setup for any needed changes.
  * Create multiple Wikiframe server environments: test, fallback, and production.
+ * Move Git repository to unlv server.
  * Write "runbook" for deploying, configuring, and troubleshooting the app.
  * Get the mysqlimport utility working on the server: for updates to Wikiframe config/SPARQL tables.
  * Get Django administration app pages working in server environments - for ongoing maintenance of config data in Prod.
