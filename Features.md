@@ -23,15 +23,16 @@ Features are any distinct aspect of the source code and related objects built fo
 **Supporting Requirements:** FR001, FR011, FR013
 
 ## Search Engine
-**Description:** The Search engine retrieves wikidata entities in scope and maps the semantic relationships between them using property shared property values. These results are rendered in list and graph form for every search against a Wikiframe application class. Currently, users initiate searches by typing keywords or key phrases that Wikidata uses to scan item labels and item descriptions for matches. Subsequently, once a result set is returned, users can interact with the graph to perform new searches for a given entity or semantic relationship. Alternately the user can filter by one or more Subjects on the "Search by Subjects" page by selecting one or more subjects returned from keyword search. The selections are used to load the Collections_filtered page with all results available for the selected subjects. Processing done with the search engine also keeps the Search History Queue up to date.
+**Description:** The Search engine retrieves in-scope Wikidata entities and maps the semantic relationships between them using shared property values. These results are rendered in list and graph form for every search against a Wikiframe application class. Currently, users initiate searches by typing keywords or key phrases that Wikidata uses to scan item labels and item descriptions for matches. Users can also select from a validated list of relevant facet values and combine those selections with keywords prior to search. Wikiframe supports one facet per application class: occupations for people; subjects for collections; subjects for oral histories; and instance-of for corporate bodies. Once a result set is returned, users can interact with the graph to perform new searches for a given entity or semantic relationship. Alternately the user can filter by one or more Subjects on the "Search by Subjects" page by selecting one or more subjects returned from keyword search. The selections are used to load the Collections_filtered page with all results available for the selected subjects. Processing done with the search engine also keeps the Search History Queue up to date.
 
-A future Wikiframe release will allow users to choose to show subject results on the Corporate Bodies and Oral Histories page as well as Collections.
+
 
 **Components:**
 * web_methods.reduce_search_results
 * forms.SearchForm, forms.NodeSelectForm, and forms.RestrictSubjectForm.
 * views.process_search 
-* views.'process_' functions.
+* other views.'process_' functions.
+* mappings.py
 * All application classes found in models.py, which interact with wikidata cached in the database back-end.
 
 **Supporting Requirements:** FR003..., FR004, FR014, FR015
