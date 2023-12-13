@@ -138,7 +138,7 @@ The present iteration of this feature does not support timescale, only labels fo
 * Django session object 
 * forms.py 
 * queue_mgr.py 
-* views.init_session
+* views.verify_session
 
 **Supporting Requirements:** FR014.
 
