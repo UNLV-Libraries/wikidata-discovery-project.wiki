@@ -1,3 +1,10 @@
+# September 29, 2023
+## **Headline**: Work on Wikiframe prototype is complete
+
+All features described on the features page have been implemented and deployed to the production site, excluding any specifically marked as removed or future features.  The project is in line with the [roadmap](https://github.com/UNLV-Libraries/wikidata-discovery-project/wiki/Road-Map#full-prototype) laid out by the team during the spring and summer.
+
+Andre will continue to support the Wikiframe environments while working as a volunteer. His work will focus on break/fix issues, server monitoring, and planning/presentations about Wikiframe. Hours won't exceed five per week.
+
 # Aug 4, 2023
 ## **Headline**: Wikiframe environment configuration work with sys admins beginning next week
 
